@@ -1,0 +1,3 @@
+/Users/todortodorov/C/11.04/cmake-build-debug/CMakeFiles/11_04.dir
+/Users/todortodorov/C/11.04/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/todortodorov/C/11.04/cmake-build-debug/CMakeFiles/rebuild_cache.dir
